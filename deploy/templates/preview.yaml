@@ -1,0 +1,6 @@
+apiVersion: platform.tim275.github.io/v1alpha1
+kind: Preview
+metadata:
+  name: preview-demo-pr-{{ required "pr" .Values.pr }}
+spec:
+  image: ghcr.io/tim275/preview-demo:{{ required "sha" .Values.sha }}
